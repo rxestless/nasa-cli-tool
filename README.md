@@ -17,3 +17,16 @@ Run the tool from the terminal with optional flags:
 * `python main.py --hazardous` - Filters the table to display only potentially hazardous asteroids.
 * `python main.py -s` or `python project.py --sort` - Sorts the asteroids in ascending order by ID number.
 * `python main.py --hazardous -s` or `python main.py --hazardous --sort` - Sorts the asteroids that are hazardous in ascending order by their ID number.
+
+### Installation
+
+1. **Clone the repository:**
+   ```bash
+   git clone https://github.com
+   cd nasa-cli-tool
+   ```
+
+2. **Install the required dependencies:**
+   ```bash
+   pip install -r requirements.txt
+   ```
