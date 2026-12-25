@@ -22,7 +22,7 @@ Run the tool from the terminal with optional flags:
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com
+   git clone https://github.com/rxestless/nasa-cli-tool.git
    cd nasa-cli-tool
    ```
 
