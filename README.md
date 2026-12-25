@@ -30,3 +30,5 @@ Run the tool from the terminal with optional flags:
    ```bash
    pip install -r requirements.txt
    ```
+### To check and run tests
+* `python test_main.py`
